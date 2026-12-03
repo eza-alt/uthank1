@@ -7,4 +7,8 @@ use Illuminate\Database\Eloquent\Model;
 class Payment extends Model
 {
     //
+    public function paidPaymentSchedules()
+    {
+        return $this->hasMany(PaidPaymentSchedule::class);
+    }
 }
